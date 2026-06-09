@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox, ttk
 
-# --- SEU BACKEND (Mantendo suas listas originais) ---
+# --- MEU BACKEND (Mantendo suas listas originais) ---
 lista_alunos = ["João", "Maria", "Pedro", "Ana", "Lucas"]
 lista_notas1 = [8.5, 9.0, 7.5, 6.0, 8.0]
 lista_notas2 = [7.0, 8.5, 6.5, 5.0, 7.0]
