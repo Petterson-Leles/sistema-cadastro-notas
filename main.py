@@ -45,7 +45,7 @@ def consultar_boletim_gui():
         index = lista_alunos.index(nome)
         n1 = lista_notas1[index]
         n2 = lista_notas2[index]
-        n3 = lista_notas2[index]
+        n3 = lista_notas3[index]
         n4 = lista_notas4[index]
         media = (n1 + n2 + n3 + n4) / 4
         
